@@ -200,7 +200,7 @@ for educational and portfolio purposes and should not be used for
 clinical decision-making.
 
 ## References
-https://www.kaggle.com/datasets/morisqed/cosmetics-dataset
+https://www.kaggle.com/datasets/prasad22/healthcare-dataset
 
 ## Author
 
